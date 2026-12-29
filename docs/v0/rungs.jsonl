@@ -1,0 +1,300 @@
+{"id": "C-0001", "rung": "ops", "reason": "The conversation involved a refund request which required staff approval (policy check on credits by the ops lead)."}
+{"id": "C-0002", "rung": "bug", "reason": "The user encountered a workspace creation 409 error that support could not resolve through troubleshooting."}
+{"id": "C-0003", "rung": "kb", "reason": "Resolved using established best practices for deliverability, warm-up, and open tracking settings found in documentation."}
+{"id": "C-0004", "rung": "kb", "reason": "The conversation is answered using existing pricing and policy information about annual billing."}
+{"id": "C-0005", "rung": "kb", "reason": "Resolved using existing documentation on file encoding and required CSV columns."}
+{"id": "C-0006", "rung": "kb", "reason": "The question was answered using existing company policy regarding credit rollover."}
+{"id": "C-0007", "rung": "kb", "reason": "Support explained how calendar day delays interact with campaign working-hour windows."}
+{"id": "C-0008", "rung": "kb", "reason": "Support provided standard instructions on how to export leads and cancel the subscription."}
+{"id": "C-0009", "rung": "bug", "reason": "The UI closed the import dialog without displaying the 422 error message, requiring an engineering fix."}
+{"id": "C-0010", "rung": "ops", "reason": "Staff performed a refund and checked account usage to make an exception."}
+{"id": "C-0011", "rung": "kb", "reason": "The support agent answered a product capability and workaround question using existing knowledge and documentation."}
+{"id": "C-0012", "rung": "account", "reason": "Support checked the backend campaign-worker logs and account settings to explain the schedule and disconnection."}
+{"id": "C-0013", "rung": "kb", "reason": "Answered by explaining existing product documentation regarding plan features (native HubSpot sync requires Growth/Agency) and offering a known workaround (Zapier)."}
+{"id": "C-0014", "rung": "kb", "reason": "The agent provided pricing and plan details from existing documentation to answer the customer's questions."}
+{"id": "C-0015", "rung": "bug", "reason": "importer failed to strip BOM character, requiring a code fix from engineering"}
+{"id": "C-0016", "rung": "account", "reason": "Support had to check the customer's specific team size, sender count, and billing period dates."}
+{"id": "C-0017", "rung": "ops", "reason": "Support staff manually extended the customer's trial period in the system."}
+{"id": "C-0018", "rung": "kb", "reason": "Support answered product capabilities and integration options using existing documentation/knowledge."}
+{"id": "C-0019", "rung": "kb", "reason": "The agent explains the pricing policy and coupon validity without needing account access, bug fixes, or manual operations."}
+{"id": "C-0020", "rung": "bug", "reason": "Analytics counted total replies instead of distinct leads, requiring an engineering code fix."}
+{"id": "C-0021", "rung": "kb", "reason": "The agent answered using existing documentation and policy regarding CSV import duplicate and missing field rules."}
+{"id": "C-0022", "rung": "kb", "reason": "The support agent provided standard documentation and setup steps available in the help menu."}
+{"id": "C-0023", "rung": "kb", "reason": "The issue is resolved by explaining standard authentication steps, OAuth usage, app passwords, and IMAP settings."}
+{"id": "C-0024", "rung": "kb", "reason": "The conversation was resolved by explaining existing Larkline and LinkedIn rate limits and policies."}
+{"id": "C-0025", "rung": "kb", "reason": "Support explained existing product behavior and policy regarding replied leads."}
+{"id": "C-0026", "rung": "kb", "reason": "The issue is resolved by explaining email authentication setup (SPF, DKIM, DMARC), warm-up best practices, and tracking settings documented in past knowledge."}
+{"id": "C-0027", "rung": "kb", "reason": "The support agent provided standard onboarding steps and trial credit policy which are answered by existing documentation."}
+{"id": "C-0028", "rung": "account", "reason": "Support had to check campaign logs and worker state to explain the timezone sending window."}
+{"id": "C-0029", "rung": "kb", "reason": "The customer asked about plan features and documentation, which was answered using existing policy and knowledge."}
+{"id": "C-0030", "rung": "kb", "reason": "The conversation was resolved using existing pricing and feature information."}
+{"id": "C-0031", "rung": "kb", "reason": "The support agent provided standard platform behavior and documentation on why CSV rows are skipped during import."}
+{"id": "C-0032", "rung": "bug", "reason": "Excel CSV UTF-8 BOM caused the importer to misread the header, requiring a code fix."}
+{"id": "C-0033", "rung": "kb", "reason": "The support agent provided guidance on email deliverability, sending limits, and configuration best practices using existing knowledge."}
+{"id": "C-0034", "rung": "ops", "reason": "Support staff had to manually move the client workspace on the backend to the agency subscription."}
+{"id": "C-0035", "rung": "kb", "reason": "The customer asked how to configure a webhook and what events are available, which is answered by existing documentation and policies."}
+{"id": "C-0036", "rung": "ops", "reason": "Support had to process a refund for the billing error."}
+{"id": "C-0037", "rung": "kb", "reason": "The customer asked about credit pricing and calculation rules, which were answered using existing documentation and policy."}
+{"id": "C-0038", "rung": "account", "reason": "Support checked the customer's workspace API logs to discover the file size limit error."}
+{"id": "C-0039", "rung": "ops", "reason": "Support had to process and schedule a plan change downgrade for the customer."}
+{"id": "C-0040", "rung": "kb", "reason": "Answered using existing plan policies, seat limits, and documented workarounds."}
+{"id": "C-0041", "rung": "ops", "reason": "A staff member must manually perform the workspace ownership transfer since the previous owner left."}
+{"id": "C-0042", "rung": "kb", "reason": "The question was answered using existing product documentation and policy on daily limits."}
+{"id": "C-0043", "rung": "ops", "reason": "Support staff manually changed the customer's billing plan from monthly to annual."}
+{"id": "C-0044", "rung": "kb", "reason": "The agent answered the user's questions using existing product behavior, documentation, and workarounds."}
+{"id": "C-0045", "rung": "kb", "reason": "The agent provided existing product limitations and a documented workaround without accessing account data or fixing code."}
+{"id": "C-0046", "rung": "ops", "reason": "Support staff had to manually update the account ownership from the backend because the previous owner left."}
+{"id": "C-0047", "rung": "kb", "reason": "The agent explains the existing product behavior regarding credit usage calculation and the need to manually resume campaigns after topping up."}
+{"id": "C-0048", "rung": "ops", "reason": "Support staff manually added three seats to the customer's plan account."}
+{"id": "C-0049", "rung": "kb", "reason": "The customer asked a how-to question about email deliverability best practices and where to find a setting."}
+{"id": "C-0050", "rung": "ops", "reason": "Support staff manually re-ran the failed payment charge to reactive the account."}
+{"id": "C-0051", "rung": "kb", "reason": "The issue was resolved by explaining standard browser settings regarding pop-up blockers and how the login window functions."}
+{"id": "C-0052", "rung": "kb", "reason": "The issue was resolved by explaining where to check and change the campaign timezone and working hours settings in the product."}
+{"id": "C-0053", "rung": "bug", "reason": "A half-hour offset code bug caused incorrect saves, requiring a code fix and re-saving affected items."}
+{"id": "C-0054", "rung": "ops", "reason": "Staff had to manually extend the trial period for the customer."}
+{"id": "C-0055", "rung": "kb", "reason": "The customer asked about a policy limit and explanation of how LinkedIn invites work, which is answered by existing documentation."}
+{"id": "C-0056", "rung": "ops", "reason": "Staff must manually process the workspace deletion and verify ownership transfer authorization."}
+{"id": "C-0057", "rung": "ops", "reason": "Support had to manually switch the customer's billing cycle to annual."}
+{"id": "C-0058", "rung": "kb", "reason": "The response explains how sequence delays and working hours work using existing product policy and documentation."}
+{"id": "C-0059", "rung": "kb", "reason": "The agent provided instructions on how to add a sender, addressed security, and solved the pop-up issue using existing documentation."}
+{"id": "C-0060", "rung": "kb", "reason": "The issue is resolved using known best practices and documentation on email warm-up and deliverability settings."}
+{"id": "C-0061", "rung": "ops", "reason": "Staff intervention (Tara) is needed to switch the billing cycle to annual and handle account adjustments."}
+{"id": "C-0062", "rung": "kb", "reason": "Providing a Data Processing Agreement and answering a security questionnaire is handled via standard company documentation and policy."}
+{"id": "C-0063", "rung": "ops", "reason": "Support had to manually add the extra seats for the customer since they lacked permissions."}
+{"id": "C-0064", "rung": "account", "reason": "Support had to check backend campaign-worker logs and events to find the daily limit was set to 0."}
+{"id": "C-0065", "rung": "bug", "reason": "Duplicate replies after reconnecting Gmail were caused by a known inbox dedupe bug requiring an engineering fix in the release."}
+{"id": "C-0066", "rung": "ops", "reason": "Staff needs to manually apply a credit adjustment to the customer's account."}
+{"id": "C-0067", "rung": "kb", "reason": "Support provided instructions on how to use existing export features to get the data."}
+{"id": "C-0068", "rung": "ops", "reason": "Staff had to manually send the DPA document to the customer."}
+{"id": "C-0069", "rung": "ops", "reason": "Support had to manually extend the customer's trial period in the system."}
+{"id": "C-0070", "rung": "account", "reason": "Support had to check campaign-worker logs to find the specific timezone configuration and state of the customer's campaign."}
+{"id": "C-0071", "rung": "bug", "reason": "Engineering identified and fixed a code defect in the working-hours picker for half-hour timezones."}
+{"id": "C-0072", "rung": "account", "reason": "Support had to check the customer's billing logs to see why their specific credits dropped."}
+{"id": "C-0073", "rung": "ops", "reason": "Staff had to correct the workspace price and issue a refund."}
+{"id": "C-0074", "rung": "account", "reason": "Support checked the billing log and balance to identify the credit exhaustion cause."}
+{"id": "C-0075", "rung": "ops", "reason": "Support staff had to manually update and transfer account ownership since the previous owner left."}
+{"id": "C-0076", "rung": "kb", "reason": "The customer asked about the policy regarding monthly credit rollover, which is answered by existing documentation."}
+{"id": "C-0077", "rung": "kb", "reason": "The issue was resolved by explaining the standard documentation and correct procedure for connecting Google Workspace via OAuth."}
+{"id": "C-0078", "rung": "kb", "reason": "The question is answered using standard product functionality and documentation regarding campaign editing."}
+{"id": "C-0079", "rung": "kb", "reason": "The support agent provided documentation and explanation on how to use webhooks or Zapier for Salesforce integration."}
+{"id": "C-0080", "rung": "ops", "reason": "A staff member had to manually extend the trial in the system."}
+{"id": "C-0081", "rung": "kb", "reason": "Resolved by explaining how filters work and checking them."}
+{"id": "C-0082", "rung": "ops", "reason": "Staff had to manually process a refund and guide the customer through plan cancellation."}
+{"id": "C-0083", "rung": "kb", "reason": "The agent answered policy questions about trial length and credit card requirements using existing information."}
+{"id": "C-0084", "rung": "account", "reason": "Support had to check sender-worker logs for the specific mailbox to identify an IMAP authentication failure."}
+{"id": "C-0085", "rung": "kb", "reason": "The customer asked for pricing and plan differences, which are answered by existing documentation."}
+{"id": "C-0086", "rung": "kb", "reason": "The agent explains how the existing daily limit policy works and how to configure it."}
+{"id": "C-0087", "rung": "kb", "reason": "The support agent provided documentation limits (max 10,000 rows and 5 MB) which answered the question."}
+{"id": "C-0088", "rung": "kb", "reason": "The agent explains subscription policy, sender/team limits, and when the downgrade takes effect."}
+{"id": "C-0089", "rung": "bug", "reason": "Race condition where queued emails sent after pause; required a code fix from engineering."}
+{"id": "C-0090", "rung": "bug", "reason": "The primary issue was a broken invoice download link caused by a code bug which engineering had to fix and deploy."}
+{"id": "C-0091", "rung": "account", "reason": "Support had to check the billing logs for the specific workspace to explain the credit deduction."}
+{"id": "C-0092", "rung": "account", "reason": "The agent had to inspect specific account state and troubleshoot why the sender repeatedly failed authentication."}
+{"id": "C-0093", "rung": "ops", "reason": "The customer is requesting staff action to reissue past invoices under a new legal entity."}
+{"id": "C-0094", "rung": "ops", "reason": "Staff had to process a plan change and schedule the downgrade in the account."}
+{"id": "C-0095", "rung": "bug", "reason": "A code fix was required in the product to resolve the duplicate replies and incorrect badge count caused by a broken dedupe key."}
+{"id": "C-0096", "rung": "ops", "reason": "Support staff had to manually switch the customer's account to annual billing after they upgraded."}
+{"id": "C-0097", "rung": "ops", "reason": "Support staff had to manually apply courtesy credits to the customer's account."}
+{"id": "C-0098", "rung": "bug", "reason": "Engineering identified a race condition and shipped a code fix so pause cancels queued sends."}
+{"id": "C-0099", "rung": "ops", "reason": "Support had to manually issue a credit refund for the double charges."}
+{"id": "C-0100", "rung": "account", "reason": "Agent had to check the customer's account state to see why purchased seats were not reflecting in Settings > Team."}
+{"id": "C-0101", "rung": "kb", "reason": "The support agent provided standard documentation on how to change user roles and transfer ownership."}
+{"id": "C-0102", "rung": "kb", "reason": "The agent provided existing policy information about trial duration and credit limits."}
+{"id": "C-0103", "rung": "kb", "reason": "The agent explained the auto-pause policy and how to resume the campaign."}
+{"id": "C-0104", "rung": "ops", "reason": "Support staff had to correct the workspace pricing and process a $30 refund."}
+{"id": "C-0105", "rung": "ops", "reason": "The customer is requesting a manual staff action (reissuing past invoices with a new name and VAT number)."}
+{"id": "C-0106", "rung": "ops", "reason": "Support staff manually added the 3 extra seats to the customer's account."}
+{"id": "C-0107", "rung": "ops", "reason": "Staff intervention is required to manually merge workspaces, move data between them, and handle the duplicate subscription/billing."}
+{"id": "C-0108", "rung": "ops", "reason": "Support staff had to manually re-run the failed charge to reactivate the account."}
+{"id": "C-0109", "rung": "account", "reason": "Support checked billing logs and workspace state to identify the declined renewal and expired status."}
+{"id": "C-0110", "rung": "kb", "reason": "The agent answered using existing product documentation about plan-feature limits and where integrations are located."}
+{"id": "C-0111", "rung": "ops", "reason": "Staff had to manually extend the customer's trial in the system."}
+{"id": "C-0112", "rung": "kb", "reason": "The agent provided product capability information confirming InMail is not supported and explained existing documentation/workarounds."}
+{"id": "C-0113", "rung": "ops", "reason": "Refund request required staff intervention and policy check."}
+{"id": "C-0114", "rung": "kb", "reason": "Answering how working hours and timezones function in campaigns relies on existing documentation and product behavior."}
+{"id": "C-0115", "rung": "kb", "reason": "The customer was given instructions on how to add seats and manage user roles themselves via the settings."}
+{"id": "C-0116", "rung": "kb", "reason": "The customer asked about policy details regarding credit rollover and how to add a user, which were answered using existing documentation and knowledge."}
+{"id": "C-0117", "rung": "account", "reason": "Support had to check API logs to identify the 502 errors and timeouts on the customer's webhook endpoint."}
+{"id": "C-0118", "rung": "kb", "reason": "The support agent provided standard documentation and instructions on permissions, invoice downloads, and VAT settings."}
+{"id": "C-0119", "rung": "ops", "reason": "A staff member had to review account usage and process a subscription cancellation and refund."}
+{"id": "C-0120", "rung": "kb", "reason": "The customer asked about pricing, seat limits, and policy, which were answered using existing documentation."}
+{"id": "C-0121", "rung": "bug", "reason": "Payload builder and campaign_ended issues required code fixes deployed by engineering."}
+{"id": "C-0122", "rung": "account", "reason": "Checking the workspace seat count and fixing the stale invitation state requires looking into customer account data."}
+{"id": "C-0123", "rung": "kb", "reason": "The customer asked how to cancel and what happens to lead data, which was answered using existing documentation and policies."}
+{"id": "C-0124", "rung": "kb", "reason": "The agent provided instructions on how to reconnect a LinkedIn sender experiencing a 'needs_reauth' status and how to resume the campaign."}
+{"id": "C-0125", "rung": "bug", "reason": "Support identified a known bug in inbox dedupe after reconnect and released a fix."}
+{"id": "C-0126", "rung": "kb", "reason": "The agent provided standard troubleshooting steps for a known session expiration issue."}
+{"id": "C-0127", "rung": "kb", "reason": "The agent provided product limits and instructions already documented in the knowledge base."}
+{"id": "C-0128", "rung": "bug", "reason": "Engineering identified a routing issue on custom tracking domains and deployed a code fix."}
+{"id": "C-0129", "rung": "bug", "reason": "Engineering had to fix a code issue where analytics counted each reply message instead of each lead."}
+{"id": "C-0130", "rung": "ops", "reason": "A refund had to be processed by a staff member."}
+{"id": "C-0131", "rung": "kb", "reason": "The feature is not supported and the agent explained current capabilities and workarounds."}
+{"id": "C-0132", "rung": "kb", "reason": "The agent answered a how-to question about editing a running campaign and viewing lead progress using existing product knowledge."}
+{"id": "C-0133", "rung": "bug", "reason": "app logs showed a bug in invoice links requiring a fix before the user could download"}
+{"id": "C-0134", "rung": "kb", "reason": "The answer was found in existing documentation/policy regarding where to download invoices and add a VAT number."}
+{"id": "C-0135", "rung": "kb", "reason": "The customer asked about pricing, plan differences, and limits, which are answered by existing documentation and pricing info."}
+{"id": "C-0136", "rung": "ops", "reason": "Support had to manually re-run the failed payment charge to reactivate the workspace."}
+{"id": "C-0137", "rung": "account", "reason": "Support had to check backend campaign logs to identify the timezone/working hours configuration issue."}
+{"id": "C-0138", "rung": "ops", "reason": "Support staff had to manually perform a trial extension on the customer's account."}
+{"id": "C-0139", "rung": "ops", "reason": "Support staff issued a refund, corrected the plan price, and explained permission settings."}
+{"id": "C-0140", "rung": "kb", "reason": "The customer asked about product behavior and policy, which was answered using existing documentation."}
+{"id": "C-0141", "rung": "ops", "reason": "Staff had to manually re-run the failed charge for the subscription."}
+{"id": "C-0142", "rung": "kb", "reason": "The customer asked about pricing, features, and upgrade rules, which are answered by existing documentation and policy."}
+{"id": "C-0143", "rung": "account", "reason": "Staff had to look inside the customer's account to verify identity and reset 2FA / update email."}
+{"id": "C-0144", "rung": "bug", "reason": "The support agent found a defect where the unsubscribe path wasn't proxied and deployed a code fix."}
+{"id": "C-0145", "rung": "ops", "reason": "Staff had to manually perform the subscription plan change for the customer."}
+{"id": "C-0146", "rung": "kb", "reason": "The support agent provided documentation on row and file size limits for lead imports."}
+{"id": "C-0147", "rung": "kb", "reason": "answered using existing documentation and standard product how-to steps"}
+{"id": "C-0148", "rung": "account", "reason": "Checked internal credit costs and usage details specific to the customer's account."}
+{"id": "C-0149", "rung": "bug", "reason": "The support agent identified code issues in the payload builder and event firing from the last deploy, requiring engineering fixes."}
+{"id": "C-0150", "rung": "kb", "reason": "The customer asked for onboarding steps and how to import a CSV, which was answered using existing documentation."}
+{"id": "C-0151", "rung": "ops", "reason": "Support had to manually re-run the failed charge to reactivate the account."}
+{"id": "C-0152", "rung": "ops", "reason": "Staff had to manually apply a trial extension to the customer's account."}
+{"id": "C-0153", "rung": "ops", "reason": "Staff had to manually re-run the failed charge and reactivate the account."}
+{"id": "C-0154", "rung": "kb", "reason": "The agent answered questions about pricing, credit consumption rules, how to top up, and how to resume campaigns."}
+{"id": "C-0155", "rung": "account", "reason": "Support checked internal webhook delivery logs and IP/status codes for the specific customer's account."}
+{"id": "C-0156", "rung": "account", "reason": "Support had to check the billing logs for the specific account to identify the declined charge."}
+{"id": "C-0157", "rung": "kb", "reason": "The customer asked how to cancel their subscription and what happens to their data, which was answered using existing documentation/instructions."}
+{"id": "C-0158", "rung": "bug", "reason": "A code fix was required and deployed to resolve the timezone offset issue."}
+{"id": "C-0159", "rung": "kb", "reason": "Resolved by explaining platform policy and checking settings."}
+{"id": "C-0160", "rung": "ops", "reason": "Support checked the billing and processed a refund for the duplicate charge."}
+{"id": "C-0161", "rung": "kb", "reason": "The agent provided instructions on how to cancel the subscription, retain access, and locate the invoice."}
+{"id": "C-0162", "rung": "kb", "reason": "The issue was resolved by explaining where replies appear and how to clear the inbox filters."}
+{"id": "C-0163", "rung": "kb", "reason": "Resolved by explaining the known file encoding requirement (saving as CSV UTF-8 instead of plain CSV)."}
+{"id": "C-0164", "rung": "bug", "reason": "Webhook-worker payload bug and duplicate firing required a code fix and deployment."}
+{"id": "C-0165", "rung": "ops", "reason": "Staff had to process a plan cancellation and a prorated refund."}
+{"id": "C-0166", "rung": "kb", "reason": "The agent provided instructions on where replies appear, sync frequency, and how to export leads."}
+{"id": "C-0167", "rung": "bug", "reason": "A code fix was required and deployed to resolve the custom tracking domain proxy issue."}
+{"id": "C-0168", "rung": "kb", "reason": "The agent explained the existing credit limit policy and how to top up or wait for renewal."}
+{"id": "C-0169", "rung": "bug", "reason": "A code fix was required and deployed to fix the race condition with campaign pausing."}
+{"id": "C-0170", "rung": "account", "reason": "Support checked the billing logs to find out why the customer's specific campaigns paused."}
+{"id": "C-0171", "rung": "kb", "reason": "The customer needed an explanation of plan limits, pricing, and how to upgrade."}
+{"id": "C-0172", "rung": "kb", "reason": "The conversation was resolved by explaining existing product capabilities, limits, and credit costs."}
+{"id": "C-0173", "rung": "bug", "reason": "Analytics counted replies incorrectly and required a code release to fix."}
+{"id": "C-0174", "rung": "ops", "reason": "Support staff had to manually reissue past invoices to update the company name."}
+{"id": "C-0175", "rung": "kb", "reason": "The agent provided standard role configuration and ownership transfer instructions that are documented information."}
+{"id": "C-0176", "rung": "kb", "reason": "The explanation of LinkedIn session expiration and how-to steps are answered by existing knowledge."}
+{"id": "C-0177", "rung": "kb", "reason": "The agent provided self-service documentation on how the customer can view invoices and update their VAT number themselves."}
+{"id": "C-0178", "rung": "ops", "reason": "Staff had to manually delete the workspace and all lead data from the system."}
+{"id": "C-0179", "rung": "ops", "reason": "Support staff had to manually issue a refund for the duplicate charge."}
+{"id": "C-0180", "rung": "ops", "reason": "Staff member had to manually send the signed DPA document."}
+{"id": "C-0181", "rung": "kb", "reason": "Answered using existing documentation about integrations and webhooks."}
+{"id": "C-0182", "rung": "kb", "reason": "The questions about startup discounts, referral discounts, and bank transfer policy were answered using existing pricing policies and information."}
+{"id": "C-0183", "rung": "account", "reason": "Support checked internal logs to identify the specific IMAP authentication failure for the customer's mailbox."}
+{"id": "C-0184", "rung": "account", "reason": "Support checked the API logs for the customer's specific webhook endpoint."}
+{"id": "C-0185", "rung": "ops", "reason": "The customer requested a refund, which requires staff action to process or evaluate against policy."}
+{"id": "C-0186", "rung": "kb", "reason": "The agent provided existing product documentation and limits to answer the user's questions."}
+{"id": "C-0187", "rung": "kb", "reason": "The customer asked for a setup guide/order of operations which is documented in the Getting started page."}
+{"id": "C-0188", "rung": "ops", "reason": "Staff had to manually correct the plan price and issue a $30 refund."}
+{"id": "C-0189", "rung": "bug", "reason": "The support agent identified and fixed a code issue causing incorrect PDF paths for workspaces that changed company details."}
+{"id": "C-0190", "rung": "kb", "reason": "The customer was instructed on how to update their billing card and resume campaigns using standard product settings."}
+{"id": "C-0191", "rung": "ops", "reason": "A staff member had to calculate a prorated refund and process it for the customer."}
+{"id": "C-0192", "rung": "kb", "reason": "The question was answered using product policy and documentation about campaign limits and hard caps."}
+{"id": "C-0193", "rung": "ops", "reason": "Support processed a financial refund for the customer's account."}
+{"id": "C-0194", "rung": "account", "reason": "Support had to check backend worker logs to determine the sender's actual health state (needs_reauth)."}
+{"id": "C-0195", "rung": "kb", "reason": "The agent provided pricing information regarding annual billing and trial terms from existing docs."}
+{"id": "C-0196", "rung": "ops", "reason": "Support staff manually issued courtesy credits to the customer's account."}
+{"id": "C-0197", "rung": "ops", "reason": "Support had to manually add courtesy credits to the customer's account."}
+{"id": "C-0198", "rung": "kb", "reason": "The customer is asking how to set up webhooks for an integration, which is an informational how-to question answered by documentation."}
+{"id": "C-0199", "rung": "kb", "reason": "The issue is explained by a known policy/timing rule about when tax IDs appear on invoices."}
+{"id": "C-0200", "rung": "kb", "reason": "The question is answered by explaining existing product settings and behavior regarding campaign timezones."}
+{"id": "C-0201", "rung": "ops", "reason": "Customer requested a credit refund for the emails sent due to the bug, which requires staff action."}
+{"id": "C-0202", "rung": "account", "reason": "Support had to check backend logs to diagnose the disconnected mailbox causing the campaign issue."}
+{"id": "C-0203", "rung": "kb", "reason": "Support answered the inquiry using existing documentation regarding CRM webhooks and Zapier workarounds."}
+{"id": "C-0204", "rung": "ops", "reason": "An operations staff member had to manually verify the customer's identity and reset their 2FA settings."}
+{"id": "C-0205", "rung": "account", "reason": "Support had to check backend logs and account data to find the specific oauth invalid_grant error."}
+{"id": "C-0206", "rung": "kb", "reason": "The customer asked how to downgrade and why sender limits apply, which is answered by existing product rules and documentation."}
+{"id": "C-0207", "rung": "bug", "reason": "The importer failed to strip the byte-order mark from Excel CSV UTF-8 files, requiring a code fix."}
+{"id": "C-0208", "rung": "account", "reason": "Support checked the backend logs to confirm the specific mailbox sender status and invalid OAuth error."}
+{"id": "C-0209", "rung": "ops", "reason": "The customer requires staff intervention to manually verify identity and reset 2FA on their account."}
+{"id": "C-0210", "rung": "ops", "reason": "Support had to look up usage and process a refund for the customer."}
+{"id": "C-0211", "rung": "account", "reason": "Support checked the sender-worker logs and account state to diagnose the mismatch."}
+{"id": "C-0212", "rung": "account", "reason": "Support checked the specific workspace ledger and usage logs to explain the credit balance."}
+{"id": "C-0213", "rung": "account", "reason": "Support checked the sender logs in the backend to diagnose the LinkedIn rate limit."}
+{"id": "C-0214", "rung": "kb", "reason": "Resolved by providing documentation on how to add a sender and unblock pop-ups in Chrome."}
+{"id": "C-0215", "rung": "account", "reason": "Support checked the campaign-worker logs for the customer's specific campaign to explain the delay state."}
+{"id": "C-0216", "rung": "account", "reason": "Support had to check the specific sender-worker log and account data to find the actual health status."}
+{"id": "C-0217", "rung": "kb", "reason": "The customer asked about general billing policy and rollover rules, which were answered using existing documentation."}
+{"id": "C-0218", "rung": "ops", "reason": "Staff had to manually add courtesy credits to the customer's account."}
+{"id": "C-0219", "rung": "ops", "reason": "Support staff manually switched the customer's billing cycle to annual."}
+{"id": "C-0220", "rung": "ops", "reason": "Support staff manually switched the customer's subscription to annual billing."}
+{"id": "C-0221", "rung": "account", "reason": "Support had to check backend sender-worker logs to identify the specific OAuth invalid_grant error for the user's account."}
+{"id": "C-0222", "rung": "ops", "reason": "Support staff manually moved the existing workspace under the agency bill."}
+{"id": "C-0223", "rung": "kb", "reason": "The agent provided instructions on how to reconnect LinkedIn and resume the campaign."}
+{"id": "C-0224", "rung": "kb", "reason": "The customer asked a how-to question answered by standard documentation on settings."}
+{"id": "C-0225", "rung": "ops", "reason": "Support staff must manually move the client workspace under the Agency billing account."}
+{"id": "C-0226", "rung": "bug", "reason": "The CSV importer failed due to a byte-order mark and then failed again after the fix, requiring further code/engineering attention."}
+{"id": "C-0227", "rung": "kb", "reason": "The agent explained existing credit pricing rules for enrichment, LinkedIn, and emails from documentation."}
+{"id": "C-0228", "rung": "account", "reason": "Support checked the campaign-worker logs for the customer's specific campaign to find the delay setting."}
+{"id": "C-0229", "rung": "ops", "reason": "Support staff had to manually credit the customer back for the duplicate charge."}
+{"id": "C-0230", "rung": "kb", "reason": "The agent provided standard documentation on how to connect Microsoft 365 using OAuth instead of SMTP."}
+{"id": "C-0231", "rung": "kb", "reason": "The support agent provided instructions on how to manage roles and transfer ownership using existing documentation/policies."}
+{"id": "C-0232", "rung": "kb", "reason": "Support answered using existing platform policy and limits regarding LinkedIn connection invites."}
+{"id": "C-0233", "rung": "ops", "reason": "Staff had to process an account cancellation and issue a financial refund."}
+{"id": "C-0234", "rung": "account", "reason": "Support had to check sender-worker logs to identify the disconnected mailbox and OAuth error."}
+{"id": "C-0235", "rung": "ops", "reason": "A staff member had to manually verify identity and perform the 2FA reset."}
+{"id": "C-0236", "rung": "ops", "reason": "The customer requested a refund for a monthly charge, which requires staff action to process (even though it was denied)."}
+{"id": "C-0237", "rung": "kb", "reason": "The agent explains the bounce rate threshold policy and how to clean the list and resume the campaign."}
+{"id": "C-0238", "rung": "account", "reason": "Checked internal system logs/sender-worker to diagnose the mailbox OAuth invalid_grant state."}
+{"id": "C-0239", "rung": "ops", "reason": "A staff member must manually perform the workspace and data merge from the backend."}
+{"id": "C-0240", "rung": "ops", "reason": "Staff had to manually perform the account ownership transfer since the previous owner left."}
+{"id": "C-0241", "rung": "kb", "reason": "The support agent provided information on campaign timezone settings and open tracking best practices using existing documentation."}
+{"id": "C-0242", "rung": "ops", "reason": "The customer requested a financial refund and account cancellation, which requires staff action."}
+{"id": "C-0243", "rung": "account", "reason": "Support had to check backend API logs for the specific customer account to see why the imports were rejected."}
+{"id": "C-0244", "rung": "ops", "reason": "Support had to process a refund and correct a billing charge."}
+{"id": "C-0245", "rung": "account", "reason": "Support had to check Zephyr Labs billing logs and account state to identify the declined renewal and subscription_inactive reason."}
+{"id": "C-0246", "rung": "kb", "reason": "The conversation was resolved by explaining pricing, costs, and plan credit limits using existing documentation."}
+{"id": "C-0247", "rung": "ops", "reason": "Support staff reviewed the case and applied courtesy credits to the customer's account balance."}
+{"id": "C-0248", "rung": "ops", "reason": "The customer is asking for a refund reference number, which relates to a financial transaction action performed by staff."}
+{"id": "C-0249", "rung": "kb", "reason": "Support explained how cancellation and data export work based on existing policy and roles."}
+{"id": "C-0250", "rung": "ops", "reason": "Staff intervention required to manually update or reissue past invoices with the VAT number."}
+{"id": "C-0251", "rung": "account", "reason": "Support checked the specific charge date in the customer's account/billing logs to determine refund eligibility."}
+{"id": "C-0252", "rung": "account", "reason": "Support had to check campaign events and logs to find that the daily limit was set to zero."}
+{"id": "C-0253", "rung": "kb", "reason": "The conversation was resolved by explaining how to add a LinkedIn sender, bypass a browser pop-up blocker, and providing standard plan limits and safety guidelines documented in knowledge."}
+{"id": "C-0254", "rung": "kb", "reason": "Answering how to reconnect a sender and resume a campaign is standard product usage and documentation."}
+{"id": "C-0255", "rung": "ops", "reason": "Support staff had to manually extend the customer's trial in the system."}
+{"id": "C-0256", "rung": "account", "reason": "Support had to check the sender-worker logs to reveal the actual session status and stale connection data."}
+{"id": "C-0257", "rung": "kb", "reason": "The question was answered using existing documentation and policy regarding credit costs and top-up pricing."}
+{"id": "C-0258", "rung": "ops", "reason": "Staff had to process a financial refund for a duplicate charge."}
+{"id": "C-0259", "rung": "account", "reason": "Support checked billing logs to find the specific reason for the declined payment and account expiration."}
+{"id": "C-0260", "rung": "account", "reason": "Support checked internal sender logs to identify the specific auth status and session expiration."}
+{"id": "C-0261", "rung": "kb", "reason": "Resolved using known product documentation about Gmail OAuth and SMTP app passwords."}
+{"id": "C-0262", "rung": "kb", "reason": "The agent answered the user's questions using existing documentation and policy regarding live campaign editing and sequence limits."}
+{"id": "C-0263", "rung": "account", "reason": "Support had to check backend logs for the specific campaign to diagnose why it showed zero sent."}
+{"id": "C-0264", "rung": "account", "reason": "Support had to inspect the specific account's campaign events and logs to find the daily limit was set to 0."}
+{"id": "C-0265", "rung": "account", "reason": "Support had to check sender-worker logs to diagnose the session expiration issue."}
+{"id": "C-0266", "rung": "ops", "reason": "A staff member had to check the workspace and process a refund."}
+{"id": "C-0267", "rung": "account", "reason": "Support checked sender-worker logs to identify the IMAP authentication failure on the customer's account."}
+{"id": "C-0268", "rung": "kb", "reason": "Resolved by instructing the customer to update their stored app password in the sender settings, which is a standard configuration how-to."}
+{"id": "C-0269", "rung": "kb", "reason": "The issue is resolved by explaining the correct CSV export format (CSV UTF-8) from Excel, which is documented information."}
+{"id": "C-0270", "rung": "account", "reason": "Support had to inspect campaign worker logs and account settings to find the actual delay configured."}
+{"id": "C-0271", "rung": "kb", "reason": "The customer needed an explanation for the campaign pause due to depleted credits and instructions on how to update user roles and resume campaigns."}
+{"id": "C-0272", "rung": "kb", "reason": "Support explained existing LinkedIn rate limits and invite caps using known product information."}
+{"id": "C-0273", "rung": "ops", "reason": "Staff had to manually perform the plan change and switch to annual billing."}
+{"id": "C-0274", "rung": "kb", "reason": "Explaining file import skip criteria and how duplicate or missing fields are handled."}
+{"id": "C-0275", "rung": "kb", "reason": "The agent explains the bounce rate policy and provides documentation on how to fix and resume the campaign."}
+{"id": "C-0276", "rung": "account", "reason": "Support had to check the specific sender's logs and account state to identify the rate limit."}
+{"id": "C-0277", "rung": "ops", "reason": "Staff had to manually reissue the past invoice with updated company details."}
+{"id": "C-0278", "rung": "account", "reason": "Support checked the API log to diagnose the specific 422 import rejection on the customer's account."}
+{"id": "C-0279", "rung": "ops", "reason": "Support staff had to manually move the client workspace and combine the billing in the system."}
+{"id": "C-0280", "rung": "kb", "reason": "The support agent provided documentation and configuration instructions on how to use OAuth or generate an app password for SMTP."}
+{"id": "C-0281", "rung": "bug", "reason": "UI status column failed to update because sender status hasn't refreshed since the October migration."}
+{"id": "C-0282", "rung": "ops", "reason": "A staff member had to perform an account closure and data deletion action."}
+{"id": "C-0283", "rung": "account", "reason": "Support had to check backend logs and the customer's specific sender state to find the rate limit."}
+{"id": "C-0284", "rung": "kb", "reason": "The agent provided documented policy and troubleshooting steps explaining why campaigns pause and how to fix and resume them."}
+{"id": "C-0285", "rung": "kb", "reason": "The support agent provided documentation on maximum file size and row limits and advised splitting the file."}
+{"id": "C-0286", "rung": "ops", "reason": "Staff member approved and processed a financial refund for the renewal charge."}
+{"id": "C-0287", "rung": "kb", "reason": "The customer asked about plan pricing, limits, and comparison, which is answered by existing documentation."}
+{"id": "C-0288", "rung": "ops", "reason": "Support staff had to run a manual data cleanup script for the workspace to remove the duplicate messages."}
+{"id": "C-0289", "rung": "account", "reason": "Support needs to check specific workspace logs for the stuck campaign."}
+{"id": "C-0290", "rung": "ops", "reason": "Support had to process a refund for the customer's account."}
+{"id": "C-0291", "rung": "ops", "reason": "Support staff manually moved campaigns and leads between workspaces on the backend."}
+{"id": "C-0292", "rung": "kb", "reason": "The agent answered the user's question using existing policy and documentation about the LinkedIn invitation limits."}
+{"id": "C-0293", "rung": "kb", "reason": "The issue was resolved by providing documentation on file encoding (UTF-8) and required CSV columns."}
+{"id": "C-0294", "rung": "account", "reason": "Support had to check API logs for the specific customer account to find the import rejection error."}
+{"id": "C-0295", "rung": "ops", "reason": "Customer requested a refund and explanation of charges, which requires policy review and account action."}
+{"id": "C-0296", "rung": "kb", "reason": "The support agent explained existing policy regarding calendar days, working-hours windows, and the 1-day minimum delay."}
+{"id": "C-0297", "rung": "account", "reason": "Support checked the specific sender-worker logs inside the customer's account to diagnose the session expiration."}
+{"id": "C-0298", "rung": "kb", "reason": "The support agent explains existing product functionality and documentation about email sequences."}
+{"id": "C-0299", "rung": "account", "reason": "Support had to check the customer's billing logs to explain where the credits were consumed."}
+{"id": "C-0300", "rung": "kb", "reason": "The support agent provided instructions on how to use existing export features."}
